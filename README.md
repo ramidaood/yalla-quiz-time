@@ -77,6 +77,38 @@ shepsi/
 - Wrong questions are tracked for focused practice
 - Data can be cleared for a fresh start
 
+## Deployment
+
+This project uses GitHub Actions for automatic deployment to GitHub Pages.
+
+### Automatic Deployment
+
+The application is automatically deployed to GitHub Pages whenever code is pushed to the `main` branch. The deployment process:
+
+1. **Triggers on push** to the main branch
+2. **Builds the project** using Vite
+3. **Deploys to GitHub Pages** using the official GitHub Actions
+
+### Manual Deployment
+
+To deploy manually:
+
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+
+2. The built files will be in the `dist/` directory
+
+### GitHub Pages Setup
+
+To enable GitHub Pages:
+
+1. Go to your repository Settings
+2. Navigate to Pages section
+3. Set source to "GitHub Actions"
+4. The site will be available at: `https://ramidaood.github.io/yalla-quiz-time`
+
 ## Development
 
 ### Available Scripts
