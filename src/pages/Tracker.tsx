@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { ArrowLeft, ArrowRight, BookOpen, CheckCircle, RotateCcw } from 'lucide-react';
-import { QuizQuestion, WrongQuestionTracker } from '@/types/quiz';
+import { QuizQuestion, WrongQuestionTracker, SessionData } from '@/types/quiz';
 
 const Tracker = () => {
   const navigate = useNavigate();
@@ -82,7 +82,7 @@ const Tracker = () => {
     const tracker: WrongQuestionTracker = {};
 
     // Process sessions chronologically (oldest first)
-    sessions.forEach((session: any, sessionIndex: number) => {
+    sessions.forEach((session: SessionData, sessionIndex: number) => {
       console.log(`Processing session ${sessionIndex}:`, {
         correctQuestions: session.correctQuestions?.length || 0,
         wrongQuestions: session.wrongQuestions?.length || 0,

@@ -56,7 +56,7 @@ const QuizAppNew = () => {
         const sessionsData = JSON.parse(sessions);
         const allWrongQuestions = new Set<QuizQuestion>();
         
-        sessionsData.forEach((session: any) => {
+        sessionsData.forEach((session: SessionData) => {
           if (session.wrongQuestions && session.wrongQuestions.length > 0) {
             session.wrongQuestions.forEach((question: QuizQuestion) => {
               allWrongQuestions.add(question);
