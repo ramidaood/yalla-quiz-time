@@ -1,73 +1,113 @@
-# Welcome to your Lovable project
+# Shepsi - לחלום זקנה
 
-## Project info
+## About
 
-**URL**: https://lovable.dev/projects/38a78541-4123-4cd9-81d6-dbe417a742cc
+**Shepsi** is an interactive Hebrew quiz application focused on the course "לחלום זקנה" (To Dream Old Age). The application provides a comprehensive learning experience with RTL (Right-to-Left) support for Hebrew text.
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+- **Interactive Quiz System**: Dynamic question loading with immediate feedback
+- **Progress Tracking**: Real-time progress monitoring with localStorage persistence
+- **Wrong Questions Focus**: Dedicated practice mode for questions answered incorrectly
+- **RTL Support**: Full Hebrew language support with proper text direction
+- **Responsive Design**: Optimized for desktop and mobile devices
+- **Session Management**: Automatic progress saving and session tracking
 
-**Use Lovable**
+## Technology Stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/38a78541-4123-4cd9-81d6-dbe417a742cc) and start prompting.
+- **Frontend**: React 18 with TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS with shadcn/ui components
+- **Routing**: React Router DOM
+- **State Management**: React Hooks with localStorage persistence
 
-Changes made via Lovable will be committed automatically to this repo.
+## Getting Started
 
-**Use your preferred IDE**
+### Prerequisites
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Node.js (version 16 or higher)
+- npm or yarn
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Installation
 
-Follow these steps:
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd shepsi
+```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. Install dependencies:
+```bash
+npm install
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+3. Start the development server:
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+4. Open your browser and navigate to `http://localhost:8081`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Project Structure
 
-**Use GitHub Codespaces**
+```
+shepsi/
+├── src/
+│   ├── components/     # React components
+│   ├── pages/         # Page components
+│   ├── types/         # TypeScript type definitions
+│   └── lib/           # Utility functions
+├── data/              # Question data files
+├── public/            # Static assets
+└── index.html         # Main HTML file
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Usage
 
-## What technologies are used for this project?
+1. **Start a Quiz**: Click "טען שאלות" to begin a new quiz session
+2. **Answer Questions**: Select your answer and click "Submit Answer"
+3. **Review Progress**: Use "צפה במעקב שאלות" to view your progress
+4. **Practice Wrong Questions**: Click "התחל עם שאלות שגויות" to focus on incorrect answers
+5. **Clear Data**: Use "נקה את כל הנתונים" for a fresh start
 
-This project is built with:
+## Data Management
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- All progress is automatically saved to localStorage
+- Session data includes correct/wrong answers and user responses
+- Wrong questions are tracked for focused practice
+- Data can be cleared for a fresh start
 
-## How can I deploy this project?
+## Development
 
-Simply open [Lovable](https://lovable.dev/projects/38a78541-4123-4cd9-81d6-dbe417a742cc) and click on Share -> Publish.
+### Available Scripts
 
-## Can I connect a custom domain to my Lovable project?
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
 
-Yes, you can!
+### Adding Questions
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Questions are stored in JSON format in the `data/` directory. Each question should follow this structure:
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+```json
+{
+  "question": "שאלה בעברית",
+  "options": ["תשובה א", "תשובה ב", "תשובה ג", "תשובה ד"],
+  "correct_answer": "א"
+}
+```
+
+## Copyright
+
+© 2024 **Rami Daood**. All rights reserved.
+
+This project is licensed under the MIT License.
+
+## License
+
+MIT License - see LICENSE file for details.
+
+---
+
+**Shepsi** - Empowering learning through interactive Hebrew quizzes.

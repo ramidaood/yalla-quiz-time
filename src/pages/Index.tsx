@@ -1,8 +1,8 @@
 
-import QuizApp from '@/components/QuizApp';
+import QuizAppNew from '@/components/QuizAppNew';
 
 const Index = () => {
-  return <QuizApp />;
+  return <QuizAppNew />;
 };
 
 export default Index;
